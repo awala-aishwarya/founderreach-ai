@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "name": "Sarvam AI Official Website",
     "url": "https://www.sarvam.ai/about-us",
@@ -36,5 +36,47 @@
       "company_description"
     ],
     "collection_method": "Manual public research"
+  },
+  {
+    "name": "Atomicwork Official About Page",
+    "url": "https://www.atomicwork.com/company/about",
+    "source_type": "official_website",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founder_name",
+      "role",
+      "education",
+      "experience",
+      "bio"
+    ],
+    "collection_method": "Public source review"
+  },
+  {
+    "name": "Clueso Official About Page",
+    "url": "https://www.clueso.io/about",
+    "source_type": "official_website",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founder_name",
+      "role",
+      "education",
+      "experience",
+      "bio"
+    ],
+    "collection_method": "Public source review"
+  },
+  {
+    "name": "Clueso Y Combinator Profile",
+    "url": "https://www.ycombinator.com/companies/clueso",
+    "source_type": "startup_directory",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founder_name",
+      "role",
+      "education",
+      "experience",
+      "bio"
+    ],
+    "collection_method": "Public source review"
   }
 ]

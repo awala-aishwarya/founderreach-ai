@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "name": "Sarvam AI",
     "website": "https://www.sarvam.ai",
@@ -8,8 +8,17 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2023,
-    "technologies": ["LLMs", "NLP", "Generative AI", "Speech AI"],
-    "tags": ["Foundation Models", "Indian Languages", "AI Research"],
+    "technologies": [
+      "LLMs",
+      "NLP",
+      "Generative AI",
+      "Speech AI"
+    ],
+    "tags": [
+      "Foundation Models",
+      "Indian Languages",
+      "AI Research"
+    ],
     "source_urls": [
       "https://www.sarvam.ai/about-us",
       "https://inc42.com/startups/indian-ai-startup-tracker/"
@@ -25,8 +34,16 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2023,
-    "technologies": ["AI Agents", "APIs", "Tool Calling"],
-    "tags": ["Developer Tools", "Agentic AI", "Automation"],
+    "technologies": [
+      "AI Agents",
+      "APIs",
+      "Tool Calling"
+    ],
+    "tags": [
+      "Developer Tools",
+      "Agentic AI",
+      "Automation"
+    ],
     "source_urls": [
       "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
     ],
@@ -41,10 +58,18 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2022,
-    "technologies": ["Artificial Intelligence", "Workflow Automation"],
-    "tags": ["Enterprise AI", "SaaS", "IT Operations"],
+    "technologies": [
+      "Artificial Intelligence",
+      "Workflow Automation"
+    ],
+    "tags": [
+      "Enterprise AI",
+      "SaaS",
+      "IT Operations"
+    ],
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.atomicwork.com/company/about"
     ],
     "selection_reason": "Relevant to enterprise software, AI automation and full-stack engineering."
   },
@@ -57,10 +82,19 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2023,
-    "technologies": ["Generative AI", "Video AI"],
-    "tags": ["Content Automation", "SaaS", "Product Documentation"],
+    "technologies": [
+      "Generative AI",
+      "Video AI"
+    ],
+    "tags": [
+      "Content Automation",
+      "SaaS",
+      "Product Documentation"
+    ],
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.clueso.io/about",
+      "https://www.ycombinator.com/companies/clueso"
     ],
     "selection_reason": "Relevant to generative AI, multimedia applications and product engineering."
   },
@@ -73,8 +107,15 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2020,
-    "technologies": ["Artificial Intelligence", "Medical Coding"],
-    "tags": ["Healthcare", "Automation", "Enterprise AI"],
+    "technologies": [
+      "Artificial Intelligence",
+      "Medical Coding"
+    ],
+    "tags": [
+      "Healthcare",
+      "Automation",
+      "Enterprise AI"
+    ],
     "source_urls": [
       "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
     ],
@@ -89,8 +130,15 @@
     "city": "Bengaluru",
     "country": "India",
     "founded_year": 2023,
-    "technologies": ["Generative AI", "Video AI"],
-    "tags": ["Creative AI", "Entertainment", "Content Generation"],
+    "technologies": [
+      "Generative AI",
+      "Video AI"
+    ],
+    "tags": [
+      "Creative AI",
+      "Entertainment",
+      "Content Generation"
+    ],
     "source_urls": [
       "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
     ],

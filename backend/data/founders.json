@@ -4,9 +4,13 @@
     "full_name": "Vivek Raghavan",
     "role": "Co-founder",
     "location": "",
-    "bio": "Co-founder of Sarvam AI.",
+    "bio": "Co-founder of Sarvam AI with experience in India's digital public infrastructure.",
     "education": [],
-    "experience": [],
+    "experience": [
+      {
+        "description": "Indian digital public infrastructure"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -24,9 +28,13 @@
     "full_name": "Pratyush Kumar",
     "role": "Co-founder",
     "location": "",
-    "bio": "Co-founder of Sarvam AI.",
+    "bio": "Co-founder of Sarvam AI with experience in open-source AI for Indian languages.",
     "education": [],
-    "experience": [],
+    "experience": [
+      {
+        "description": "Open-source AI for Indian languages"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -82,11 +90,16 @@
   {
     "startup_name": "Atomicwork",
     "full_name": "Vijay Rayapati",
-    "role": "Co-founder",
+    "role": "Co-founder & CEO",
     "location": "",
-    "bio": "Co-founder of Atomicwork.",
+    "bio": "Co-founder and CEO of Atomicwork. Previously held a VP and GM role at Nutanix.",
     "education": [],
-    "experience": [],
+    "experience": [
+      {
+        "company": "Nutanix",
+        "role": "VP and GM"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -96,17 +109,23 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.atomicwork.com/company/about"
     ]
   },
   {
     "startup_name": "Atomicwork",
     "full_name": "Kiran Darisi",
-    "role": "Co-founder",
+    "role": "Co-founder & CTO",
     "location": "",
-    "bio": "Co-founder of Atomicwork.",
+    "bio": "Co-founder and CTO of Atomicwork. Previously part of the Freshworks founding team.",
     "education": [],
-    "experience": [],
+    "experience": [
+      {
+        "company": "Freshworks",
+        "role": "Founding team"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -116,17 +135,23 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.atomicwork.com/company/about"
     ]
   },
   {
     "startup_name": "Atomicwork",
     "full_name": "Parsuram Vijayasankar",
-    "role": "Co-founder",
+    "role": "Co-founder & Chief Designer",
     "location": "",
-    "bio": "Co-founder of Atomicwork.",
+    "bio": "Co-founder and design leader at Atomicwork. Previously part of the Freshworks founding team.",
     "education": [],
-    "experience": [],
+    "experience": [
+      {
+        "company": "Freshworks",
+        "role": "Founding team"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -136,16 +161,21 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.atomicwork.com/company/about"
     ]
   },
   {
     "startup_name": "Clueso",
     "full_name": "Akash Anand",
-    "role": "Co-founder",
+    "role": "Co-founder & CEO",
     "location": "",
-    "bio": "Co-founder of Clueso.",
-    "education": [],
+    "bio": "Co-founder and CEO of Clueso, building AI-powered video products.",
+    "education": [
+      {
+        "institution": "IIT Madras"
+      }
+    ],
     "experience": [],
     "skills": [],
     "interests": [],
@@ -156,17 +186,33 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.clueso.io/about",
+      "https://www.ycombinator.com/companies/clueso"
     ]
   },
   {
     "startup_name": "Clueso",
     "full_name": "Prajwal Prakash",
-    "role": "Co-founder",
+    "role": "Co-founder & CTO",
     "location": "",
-    "bio": "Co-founder of Clueso.",
-    "education": [],
-    "experience": [],
+    "bio": "Co-founder and CTO of Clueso with a computer science and AI background.",
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "field": "Computer Science",
+        "graduation_year": 2022
+      }
+    ],
+    "experience": [
+      {
+        "company": "Adobe AI",
+        "role": "Intern"
+      },
+      {
+        "description": "Previously built Desklamp"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
@@ -176,16 +222,23 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.clueso.io/about",
+      "https://www.ycombinator.com/companies/clueso"
     ]
   },
   {
     "startup_name": "Clueso",
     "full_name": "Neel Balar",
-    "role": "Co-founder",
+    "role": "Co-founder & CBO",
     "location": "",
-    "bio": "Co-founder of Clueso.",
-    "education": [],
+    "bio": "Co-founder and CBO of Clueso with experience building consumer software.",
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "field": "Engineering Design and Data Science"
+      }
+    ],
     "experience": [],
     "skills": [],
     "interests": [],
@@ -196,7 +249,9 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.clueso.io/about",
+      "https://www.ycombinator.com/companies/clueso"
     ]
   },
   {
