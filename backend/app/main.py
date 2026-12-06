@@ -6,6 +6,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.core.config import settings
+from app.api.router import api_router
 from app.core.database import engine, init_db
 
 
@@ -42,6 +43,11 @@ app.add_middleware(
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+)
+
+app.include_router(
+    api_router,
+    prefix=settings.API_PREFIX,
 )
 
 
