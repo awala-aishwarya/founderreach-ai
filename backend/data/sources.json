@@ -1,0 +1,40 @@
+﻿[
+  {
+    "name": "Sarvam AI Official Website",
+    "url": "https://www.sarvam.ai/about-us",
+    "source_type": "official_company",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founder_names",
+      "founding_year",
+      "company_description"
+    ],
+    "collection_method": "Manual public research"
+  },
+  {
+    "name": "AI Boom i - Anchor 30",
+    "url": "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+    "source_type": "industry_organization",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "company_names",
+      "founder_names",
+      "founding_year",
+      "company_description",
+      "operating_locations"
+    ],
+    "collection_method": "Manual public research"
+  },
+  {
+    "name": "Inc42 Indian AI Startup Tracker",
+    "url": "https://inc42.com/startups/indian-ai-startup-tracker/",
+    "source_type": "industry_publication",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "industry",
+      "company_location",
+      "company_description"
+    ],
+    "collection_method": "Manual public research"
+  }
+]

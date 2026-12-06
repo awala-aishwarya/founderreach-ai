@@ -1,0 +1,99 @@
+﻿[
+  {
+    "name": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "domain": "sarvam.ai",
+    "description": "Develops foundation models and AI products designed for Indian languages and use cases.",
+    "industry": "Artificial Intelligence",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2023,
+    "technologies": ["LLMs", "NLP", "Generative AI", "Speech AI"],
+    "tags": ["Foundation Models", "Indian Languages", "AI Research"],
+    "source_urls": [
+      "https://www.sarvam.ai/about-us",
+      "https://inc42.com/startups/indian-ai-startup-tracker/"
+    ],
+    "selection_reason": "Relevant to candidates interested in language models, NLP and AI research."
+  },
+  {
+    "name": "Composio",
+    "website": "https://composio.dev",
+    "domain": "composio.dev",
+    "description": "Provides integrations and tool connectivity for AI agents.",
+    "industry": "Artificial Intelligence",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2023,
+    "technologies": ["AI Agents", "APIs", "Tool Calling"],
+    "tags": ["Developer Tools", "Agentic AI", "Automation"],
+    "source_urls": [
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+    ],
+    "selection_reason": "Relevant to agentic AI, backend engineering and API integration candidates."
+  },
+  {
+    "name": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "domain": "atomicwork.com",
+    "description": "Develops AI-powered IT service and employee support solutions.",
+    "industry": "Enterprise SaaS",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2022,
+    "technologies": ["Artificial Intelligence", "Workflow Automation"],
+    "tags": ["Enterprise AI", "SaaS", "IT Operations"],
+    "source_urls": [
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+    ],
+    "selection_reason": "Relevant to enterprise software, AI automation and full-stack engineering."
+  },
+  {
+    "name": "Clueso",
+    "website": "https://www.clueso.io",
+    "domain": "clueso.io",
+    "description": "Builds AI-powered tools for product videos and documentation.",
+    "industry": "Artificial Intelligence",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2023,
+    "technologies": ["Generative AI", "Video AI"],
+    "tags": ["Content Automation", "SaaS", "Product Documentation"],
+    "source_urls": [
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+    ],
+    "selection_reason": "Relevant to generative AI, multimedia applications and product engineering."
+  },
+  {
+    "name": "Arintra",
+    "website": "https://www.arintra.com",
+    "domain": "arintra.com",
+    "description": "Develops AI solutions for autonomous medical coding.",
+    "industry": "HealthTech",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2020,
+    "technologies": ["Artificial Intelligence", "Medical Coding"],
+    "tags": ["Healthcare", "Automation", "Enterprise AI"],
+    "source_urls": [
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+    ],
+    "selection_reason": "Relevant to healthcare AI and intelligent document processing."
+  },
+  {
+    "name": "Dashverse",
+    "website": "https://dashverse.ai",
+    "domain": "dashverse.ai",
+    "description": "Builds AI-powered creative tools for comics and video content.",
+    "industry": "Artificial Intelligence",
+    "city": "Bengaluru",
+    "country": "India",
+    "founded_year": 2023,
+    "technologies": ["Generative AI", "Video AI"],
+    "tags": ["Creative AI", "Entertainment", "Content Generation"],
+    "source_urls": [
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+    ],
+    "selection_reason": "Relevant to creative AI and multimedia software development."
+  }
+]
