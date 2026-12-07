@@ -78,5 +78,58 @@
       "bio"
     ],
     "collection_method": "Public source review"
+  },
+  {
+    "name": "Lightspeed Composio Portfolio",
+    "url": "https://lsip.com/company/composio/",
+    "source_type": "investor_portfolio",
+    "fields": [
+      "founder_names",
+      "founding_year",
+      "funding_stage",
+      "company_description"
+    ],
+    "accessed_at": "2026-12-07",
+    "collection_method": "Public source review with AI-assisted research"
+  },
+  {
+    "name": "Karan Vaidya Professional Website",
+    "url": "https://www.kvaidya.com/",
+    "source_type": "founder_website",
+    "fields": [
+      "founder_name",
+      "role",
+      "education",
+      "experience",
+      "professional_url",
+      "published_professional_contact"
+    ],
+    "accessed_at": "2026-12-07",
+    "collection_method": "Public source review with AI-assisted research"
+  },
+  {
+    "name": "Z47 Dashverse Portfolio",
+    "url": "https://www.z47.com/portfolio/dashverse",
+    "source_type": "investor_portfolio",
+    "fields": [
+      "founder_names",
+      "company_description"
+    ],
+    "accessed_at": "2026-12-07",
+    "collection_method": "Public source review with AI-assisted research"
+  },
+  {
+    "name": "Z47 Dashverse Funding Announcement",
+    "url": "https://z47.com/news/z47-backed-dashverse-raises-13m-series-a-to-unlock-the-next-wave-of-ai-native-entertainment",
+    "source_type": "investor_announcement",
+    "fields": [
+      "founder_names",
+      "founding_year",
+      "operating_locations",
+      "funding_stage",
+      "company_description"
+    ],
+    "accessed_at": "2026-12-07",
+    "collection_method": "Public source review with AI-assisted research"
   }
 ]

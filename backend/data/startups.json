@@ -45,9 +45,11 @@
       "Automation"
     ],
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://lsip.com/company/composio/"
     ],
-    "selection_reason": "Relevant to agentic AI, backend engineering and API integration candidates."
+    "selection_reason": "Relevant to agentic AI, backend engineering and API integration candidates.",
+    "funding_stage": "Series A"
   },
   {
     "name": "Atomicwork",
@@ -125,7 +127,7 @@
     "name": "Dashverse",
     "website": "https://dashverse.ai",
     "domain": "dashverse.ai",
-    "description": "Builds AI-powered creative tools for comics and video content.",
+    "description": "Builds AI-powered tools and platforms for digital comics, generative video and mobile-first storytelling.",
     "industry": "Artificial Intelligence",
     "city": "Bengaluru",
     "country": "India",
@@ -140,8 +142,11 @@
       "Content Generation"
     ],
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.z47.com/portfolio/dashverse",
+      "https://z47.com/news/z47-backed-dashverse-raises-13m-series-a-to-unlock-the-next-wave-of-ai-native-entertainment"
     ],
-    "selection_reason": "Relevant to creative AI and multimedia software development."
+    "selection_reason": "Relevant to creative AI and multimedia software development.",
+    "funding_stage": "Series A"
   }
 ]

@@ -64,27 +64,41 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://lsip.com/company/composio/"
     ]
   },
   {
     "startup_name": "Composio",
     "full_name": "Karan Vaidya",
-    "role": "Co-founder",
+    "role": "Co-founder & CTO",
     "location": "",
-    "bio": "Co-founder of Composio.",
-    "education": [],
-    "experience": [],
+    "bio": "Co-founder and CTO of Composio, with an IIT Bombay background and previous experience at Google and Rubrik.",
+    "education": [
+      {
+        "description": "IIT Bombay"
+      }
+    ],
+    "experience": [
+      {
+        "description": "Google"
+      },
+      {
+        "description": "Rubrik"
+      }
+    ],
     "skills": [],
     "interests": [],
     "linkedin_url": "",
-    "professional_url": "",
+    "professional_url": "https://www.kvaidya.com/",
     "email": null,
     "email_status": "unknown",
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://lsip.com/company/composio/",
+      "https://www.kvaidya.com/"
     ]
   },
   {
@@ -311,7 +325,9 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.z47.com/portfolio/dashverse",
+      "https://z47.com/news/z47-backed-dashverse-raises-13m-series-a-to-unlock-the-next-wave-of-ai-native-entertainment"
     ]
   },
   {
@@ -331,7 +347,9 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.z47.com/portfolio/dashverse",
+      "https://z47.com/news/z47-backed-dashverse-raises-13m-series-a-to-unlock-the-next-wave-of-ai-native-entertainment"
     ]
   },
   {
@@ -351,7 +369,9 @@
     "email_confidence": 0.0,
     "email_source": "",
     "source_urls": [
-      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/"
+      "https://aiboomi.org/blogs/introducing-anchor-30-indias-ai-native-companies-at-scale/",
+      "https://www.z47.com/portfolio/dashverse",
+      "https://z47.com/news/z47-backed-dashverse-raises-13m-series-a-to-unlock-the-next-wave-of-ai-native-entertainment"
     ]
   }
 ]

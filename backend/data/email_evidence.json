@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "startup_name": "Composio",
+    "founder_name": "Karan Vaidya",
+    "email": "karan@composio.dev",
+    "source_url": "https://www.kvaidya.com/",
+    "source_excerpt": "Karan Vaidya — Co-founder & CTO, Composio — karan@composio.dev",
+    "contact_type": "founder",
+    "reviewed": true,
+    "reviewed_at": "2026-12-07T00:00:00+00:00"
+  }
+]
