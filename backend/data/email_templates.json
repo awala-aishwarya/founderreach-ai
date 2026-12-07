@@ -1,0 +1,62 @@
+{
+    "outreach": {
+        "professional": {
+            "subject": "Exploring opportunities at {{ startup_name }}",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best regards,",
+            "cta": "Would you be open to a brief conversation about potential opportunities with your team?"
+        },
+        "friendly": {
+            "subject": "Interested in what {{ startup_name }} is building",
+            "greeting": "Hey {{ founder_first_name }},",
+            "closing": "Thanks,",
+            "cta": "I'd love to connect and learn more about your team and any opportunities to contribute."
+        },
+        "concise": {
+            "subject": "Connecting with {{ startup_name }}",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best,",
+            "cta": "Would you be available for a quick conversation?"
+        }
+    },
+    "follow_up": {
+        "professional": {
+            "subject": "Following up - {{ startup_name }}",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best regards,",
+            "cta": "I'd appreciate the opportunity to connect whenever convenient."
+        },
+        "friendly": {
+            "subject": "Quick follow-up - {{ startup_name }}",
+            "greeting": "Hey {{ founder_first_name }},",
+            "closing": "Thanks,",
+            "cta": "Happy to connect whenever you have some time."
+        },
+        "concise": {
+            "subject": "Following up - {{ startup_name }}",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best,",
+            "cta": "Would you be open to connecting?"
+        }
+    },
+    "thank_you": {
+        "professional": {
+            "subject": "Thank you - {{ startup_name }}",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best regards,",
+            "cta": "I look forward to staying in touch."
+        },
+        "friendly": {
+            "subject": "Thanks for connecting!",
+            "greeting": "Hey {{ founder_first_name }},",
+            "closing": "Thanks again,",
+            "cta": "Looking forward to staying connected."
+        },
+        "concise": {
+            "subject": "Thank you",
+            "greeting": "Hi {{ founder_first_name }},",
+            "closing": "Best,",
+            "cta": "I appreciate your time."
+        }
+    }
+}

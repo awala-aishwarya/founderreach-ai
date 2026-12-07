@@ -7,6 +7,7 @@ from app.api.routes import (
     profile,
     matching,
     email_verification,
+    outreach,
 )
 
 
@@ -18,3 +19,4 @@ api_router.include_router(founders.router)
 api_router.include_router(profile.router)
 api_router.include_router(matching.router)
 api_router.include_router(email_verification.router)
+api_router.include_router(outreach.router)
