@@ -1,28 +1,107 @@
-import { Rocket, CheckCircle2 } from 'lucide-react'
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
 
-function App() {
+import { Toaster } from "react-hot-toast";
+
+import { AuthProvider } from "./context/AuthContext";
+import { ThemeProvider } from "./context/ThemeContext";
+
+import LandingPage from "./pages/LandingPage";
+import LoginPage from "./pages/LoginPage";
+import RegisterPage from "./pages/RegisterPage";
+import DashboardPage from "./pages/DashboardPage";
+import ProfilePage from "./pages/ProfilePage";
+import DiscoverPage from "./pages/DiscoverPage";
+import FounderPage from "./pages/FounderPage";
+import MessagesPage from "./pages/MessagesPage";
+import PipelinePage from "./pages/PipelinePage";
+import SettingsPage from "./pages/SettingsPage";
+
+import ProtectedRoute from "./components/layout/ProtectedRoute";
+import AppLayout from "./components/layout/AppLayout";
+
+export default function App() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-slate-950 text-white">
-      <div className="text-center p-8">
-        <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-indigo-600">
-          <Rocket size={40} />
-        </div>
+    <BrowserRouter>
+      <AuthProvider>
+        <ThemeProvider>
+          <Toaster
+            position="top-right"
+            toastOptions={{
+              duration: 3500,
+              style: {
+                borderRadius: "12px",
+                fontSize: "14px",
+              },
+            }}
+          />
 
-        <h1 className="text-5xl font-bold tracking-tight">
-          FounderReach<span className="text-indigo-400"> AI</span>
-        </h1>
+          <Routes>
+            <Route
+              path="/"
+              element={<LandingPage />}
+            />
 
-        <p className="mt-4 text-lg text-slate-400">
-          Discover. Connect. Grow.
-        </p>
+            <Route
+              path="/login"
+              element={<LoginPage />}
+            />
 
-        <div className="mt-8 flex items-center justify-center gap-2 text-emerald-400">
-          <CheckCircle2 size={20} />
-          Frontend configured successfully
-        </div>
-      </div>
-    </main>
-  )
+            <Route
+              path="/register"
+              element={<RegisterPage />}
+            />
+
+            <Route element={<ProtectedRoute />}>
+              <Route element={<AppLayout />}>
+                <Route
+                  path="/dashboard"
+                  element={<DashboardPage />}
+                />
+
+                <Route
+                  path="/profile"
+                  element={<ProfilePage />}
+                />
+
+                <Route
+                  path="/discover"
+                  element={<DiscoverPage />}
+                />
+
+                <Route
+                  path="/founders/:id"
+                  element={<FounderPage />}
+                />
+
+                <Route
+                  path="/messages"
+                  element={<MessagesPage />}
+                />
+
+                <Route
+                  path="/pipeline"
+                  element={<PipelinePage />}
+                />
+
+                <Route
+                  path="/settings"
+                  element={<SettingsPage />}
+                />
+              </Route>
+            </Route>
+
+            <Route
+              path="*"
+              element={<Navigate to="/" replace />}
+            />
+          </Routes>
+        </ThemeProvider>
+      </AuthProvider>
+    </BrowserRouter>
+  );
 }
-
-export default App
